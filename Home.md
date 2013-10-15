@@ -1,1 +1,1 @@
-Welcome to the history wiki!
+Welcome to the Ajaxify wiki!
